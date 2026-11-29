@@ -18,6 +18,7 @@ services:
     container_name: noppakao-web
     volumes:
       - ../deployment:/deployment
+      - ../deployment/noppakao/backups:/app/backups
       - /etc/localtime:/etc/localtime:ro
     ports:
       - 7080:7080
